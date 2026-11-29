@@ -14,7 +14,7 @@ try {
             if ($records[$i] -notmatch '^(\d+):([0-5]\d(?:\.\d+)?)$') { throw 'Expected mm:ss or mm:ss.s.' }
             $seconds = [decimal]::Parse($Matches[1], $culture) * 60 + [decimal]::Parse($Matches[2], $culture)
             if ($seconds -le $previous) { throw 'Cumulative times must increase.' }
-            'Lap {0} · {1} s' -f ($i+1), ($seconds-$previous).ToString('0.00', $culture)
+            'Lap {0} | {1} s' -f ($i+1), ($seconds-$previous).ToString('0.00', $culture)
             $previous = $seconds
         }
     })

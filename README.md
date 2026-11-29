@@ -4,14 +4,14 @@ Convert cumulative stopwatch readings into individual split times.
 
 ## Run
 
-In PowerShell 7+, run `./run.ps1 -InputFile ./example.txt`. Pass `-OutputFile ./result.txt` to save to a new file. Existing output files are protected.
+In Windows PowerShell 5.1 or PowerShell 7+ (both verified), run `./run.ps1 -InputFile ./example.txt`. Pass `-OutputFile ./result.txt` to save to a new file. Existing output files are protected.
 
 ## Example
 
 Cumulative readings, one mm:ss or mm:ss.s reading per line. The bundled example output includes:
 
 ```text
-Lap 2 · 50.00 s
+Lap 2 | 50.00 s
 ```
 
 ## Limitations
